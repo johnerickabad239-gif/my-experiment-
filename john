@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be My Valentine?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="heartField"></div>
+
+<!-- QUESTION SCREEN -->
+<section id="askScreen">
+  <h1>Will you be my Valentine?</h1>
+  <p class="sub">Sagot mo lang, wag mag-atubili 🌹</p>
+  <div class="btn-row">
+    <button id="yesBtn">Yes 💕</button>
+    <button id="noBtn">No</button>
+  </div>
+</section>
+
+<!-- YES SCREEN -->
+<div id="yesScreen">
+  <div id="roseWrap">
+    <div class="stem"></div>
+    <div class="leaf left"></div>
+    <div class="leaf right"></div>
+    <div class="bloom">
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="bloom-center"></div>
+    </div>
+  </div>
+  <div id="yesText">see you on Valentine's day baby</div>
+  <div id="yesSub">🌹 sabi ko na eh  🌹</div>
+</div>
+
+<audio id="loveSong" src="yeah.mp3" preload="auto"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
+
